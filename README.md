@@ -178,6 +178,9 @@ For the complete publication list, please visit my [Google Scholar](https://scho
 - **SEG Scholarship, 2026–2027**  
   Society of Exploration Geophysicists (SEG)
 
+- **Ph.D. Student Research Grant**  
+  National Research Foundation of Korea (NRF)
+
 ## Academic Profiles
 
 - [Google Scholar](https://scholar.google.co.kr/citations?user=kEaWkGQAAAAJ&hl=ko)
