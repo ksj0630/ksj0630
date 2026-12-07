@@ -189,7 +189,7 @@ For the complete publication list, please visit my [Google Scholar](https://scho
 - **2026–2027** | Recipient, SEG/WesternGeco/Carl Savit Memorial Scholarship  
   Society of Exploration Geophysicists (SEG)
 
-- Recipient, Ph.D. Student Research Grant  
+- **2025–2027** | Recipient, Ph.D. Student Research Grant  
   National Research Foundation of Korea (NRF)
 
 ## Academic Profiles
