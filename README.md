@@ -29,7 +29,7 @@
 
 ## About Me
 
-I am a Ph.D. student in exploration geophysics at Kyungpook National University.
+I am a Ph.D. candidate in exploration geophysics at Kyungpook National University.
 
 My published work covers machine learning-based prediction of subsurface elastic properties from seismic and well-log data, resolution enhancement of seismic velocity models, brittleness characterization, seismic noise attenuation, and self-supervised denoising of distributed acoustic sensing (DAS) data.
 
@@ -164,7 +164,7 @@ For the complete publication list, please visit my [Google Scholar](https://scho
 
 ## Education
 
-- **Ph.D. Studies in Exploration Geophysics**  
+- **Ph.D. Candidate in Exploration Geophysics**  
   Kyungpook National University, 2023–Present
 
 - **M.S. in Geology**  
