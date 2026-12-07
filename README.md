@@ -175,6 +175,9 @@ For the complete publication list, please visit my [Google Scholar](https://scho
 
 ## Research Projects
 
+- **Development of Distributed Acoustic Sensing based Deep Learning Technology for High-resolution Seismic Microzonation**  
+  National Research Foundation of Korea (NRF), 2026–2031
+
 - **Development of Physics-guided Hybrid Machine Learning Technology for Subsurface Seismic Velocity Estimation**  
   National Research Foundation of Korea (NRF), 2022–2026
 
