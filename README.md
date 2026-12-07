@@ -173,12 +173,12 @@ For the complete publication list, please visit my [Google Scholar](https://scho
 - **B.S. in Geology**  
   Kyungpook National University, 2021
 
-## Honors and Awards
+## Scholarships and Awards
 
-- **SEG Scholarship, 2026–2027**  
+- **2026–2027** | Recipient, SEG/WesternGeco/Carl Savit Memorial Scholarship  
   Society of Exploration Geophysicists (SEG)
 
-- **Ph.D. Student Research Grant**  
+- Recipient, Ph.D. Student Research Grant  
   National Research Foundation of Korea (NRF)
 
 ## Academic Profiles
