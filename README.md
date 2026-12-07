@@ -31,7 +31,7 @@
 
 I am a Ph.D. student in exploration geophysics at Kyungpook National University.
 
-My published work covers machine learning-based prediction of subsurface elastic properties from seismic and well-log data, resolution enhancement of seismic velocity models, brittleness characterization, and seismic noise attenuation. I am currently working on deep learning-based denoising of distributed acoustic sensing (DAS) data.
+My published work covers machine learning-based prediction of subsurface elastic properties from seismic and well-log data, resolution enhancement of seismic velocity models, brittleness characterization, seismic noise attenuation, and self-supervised denoising of distributed acoustic sensing (DAS) data.
 
 ## Research Interests
 
@@ -74,11 +74,10 @@ My published work covers machine learning-based prediction of subsurface elastic
 
 ### 05. Distributed Acoustic Sensing (DAS)
 
-*Published as co-author: Geophysical Journal International, 2026 · Ph.D. research in progress*
+*Published: Geophysical Journal International, 2026*
 
-- Self-supervised denoising of DAS vertical seismic profile data (co-authored)
-- Deep learning-based denoising of DAS microseismic data, trained on synthetic data (in progress)
-- DAS ambient noise interferometry (in progress)
+- Self-supervised denoising of DAS vertical seismic profile (DAS-VSP) data
+- Cascade network for noise attenuation in DAS data
 
 ## Research Methodologies
 
