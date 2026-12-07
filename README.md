@@ -3,7 +3,7 @@
 <h3 align="center">Exploration Geophysics Researcher</h3>
 
 <p align="center">
-  AI-driven Geophysics · Seismic Data Processing · Subsurface Characterization
+  Subsurface Elastic Properties · Seismic Velocity Models · Seismic Denoising · DAS
 </p>
 
 <p align="center">
@@ -29,101 +29,67 @@
 
 ## About Me
 
-I am a researcher in exploration geophysics specializing in machine learning-based seismic data processing, subsurface elastic property estimation, and distributed acoustic sensing (DAS).
+I am a Ph.D. student in exploration geophysics at Kyungpook National University.
 
-My research integrates geophysics, rock physics, artificial intelligence, and scientific computing to improve seismic data quality, subsurface characterization, and the reliability of geophysical interpretation.
-
-My research experience encompasses conventional geophone and fiber-optic seismic data, supervised and unsupervised machine learning, self-supervised deep learning, and probabilistic estimation of subsurface properties.
+My published work covers machine learning-based prediction of subsurface elastic properties from seismic and well-log data, resolution enhancement of seismic velocity models, brittleness characterization, and seismic noise attenuation. I am currently working on deep learning-based denoising of distributed acoustic sensing (DAS) data.
 
 ## Research Interests
 
-- Exploration Geophysics
-- Seismic Data Processing and Imaging
-- Seismic Signal Denoising and Reconstruction
-- Distributed Acoustic Sensing (DAS)
-- Vertical Seismic Profiling (VSP)
-- Machine Learning and Deep Learning in Geophysics
-- Subsurface Elastic Property Estimation
-- Seismic Velocity Model Enhancement
-- Rock Physics and Brittleness Characterization
-- Uncertainty Quantification
-- Seismic Interferometry
-- Computational Geophysics
+- Subsurface elastic property estimation from seismic and well-log data
+- Resolution enhancement of seismic velocity models
+- Rock physics and brittleness characterization
+- Machine learning-based seismic noise attenuation
+- Distributed acoustic sensing (DAS) data processing
 
 ## Research Portfolio
 
-### 01. Seismic and Geophone Denoising
+### 01. Subsurface Elastic Property Estimation
 
-- Machine learning-based seismic noise attenuation
-- Unsupervised learning for seismic signal recovery
-- Conventional geophone data processing
-- Signal preservation and reconstruction
-- Time-frequency and frequency-wavenumber analysis
+*Published: IEEE JSTARS, 2025*
 
-### 02. Distributed Acoustic Sensing (DAS)
-
-- DAS vertical seismic profile (DAS-VSP) data processing
-- Self-supervised deep learning-based denoising
-- Random, coherent, and common-mode noise attenuation
-- Passive DAS and microseismic signal analysis
-- Synthetic training dataset generation
-- Transformer-based seismic denoising
-- Frequency-dependent SNR and signal preservation analysis
-
-### 03. Seismic Velocity Model Enhancement
-
-- Machine learning-based P-wave velocity prediction
-- Spatial resolution enhancement of seismic velocity models
-- Deep learning-based subsurface model reconstruction
-- High-resolution U-Net architectures
-- Quantitative evaluation of predicted velocity models
-
-### 04. Subsurface Elastic Property Estimation
-
-- Machine learning-based elastic property prediction
+- Machine learning-based prediction of P-wave velocity, S-wave velocity, and density
 - Integration of seismic and well-log data
-- P-wave velocity (Vp) estimation
-- S-wave velocity (Vs) estimation
-- Density estimation
-- Three-dimensional subsurface property prediction
-- Deep learning and Gaussian Process-based approaches
+- Three-dimensional prediction of elastic properties
 
-### 05. Rock Physics and Brittleness Characterization
+### 02. Resolution Enhancement of Seismic Velocity Models
 
-- Elastic property-based rock characterization
+*Published: Geophysical Journal International, 2024*
+
+- Machine learning-based enhancement of the spatial resolution of seismic velocity models
+- U-Net-based architectures
+- Quantitative evaluation of the predicted velocity models
+
+### 03. Brittleness Characterization
+
+*Published: Geophysics and Geophysical Exploration, 2025*
+
+- Brittleness distribution derived from elastic properties
 - Young's modulus and Poisson's ratio analysis
-- Brittleness index estimation
-- Spatial characterization of brittleness distributions
-- Geophysical interpretation of subsurface mechanical properties
 
-### 06. Uncertainty Quantification
+### 04. Seismic Noise Attenuation
 
-- Gaussian Process regression
-- Probabilistic machine learning
-- Predictive uncertainty estimation
-- Reliability assessment of subsurface property predictions
+*Published: Geophysics and Geophysical Exploration, 2022*
 
-### 07. Seismic Processing and Computational Geophysics
+- Unsupervised machine learning for the attenuation of seismic noise
 
-- Seismic data preprocessing and filtering
-- Vibroseis seismic data processing
-- Seismic interferometry and ambient noise analysis
-- Frequency-wavenumber (F-K) analysis
-- Slowness and spectral analysis
-- Finite-difference seismic wave modeling
-- Synthetic seismic data generation
-- Quantitative signal and noise characterization
+### 05. Distributed Acoustic Sensing (DAS)
+
+*Published as co-author: Geophysical Journal International, 2026 · Ph.D. research in progress*
+
+- Self-supervised denoising of DAS vertical seismic profile data (co-authored)
+- Deep learning-based denoising of DAS microseismic data, trained on synthetic data (in progress)
+- DAS ambient noise interferometry (in progress)
 
 ## Research Methodologies
 
 | Category | Methods |
 | :--- | :--- |
 | Machine Learning | Supervised Learning, Unsupervised Learning |
-| Deep Learning | Self-supervised Learning, CNN, U-Net, LSTM, Transformer |
-| Probabilistic Modeling | Gaussian Process Regression, Uncertainty Quantification |
-| Signal Processing | FFT, F-K Analysis, Slant Stack, Spectral Analysis |
+| Deep Learning | CNN, U-Net, LSTM, Transformer |
+| Probabilistic Modeling | Gaussian Process Regression |
+| Signal Processing | FFT, F-K Analysis, Spectral Analysis |
 | Seismic Modeling | Finite-Difference Modeling, Synthetic Data Generation |
-| Performance Evaluation | SNR, PSNR, SSIM, PCC, Signal Retention, Signal Leakage |
+| Performance Evaluation | SNR, PSNR, SSIM, PCC |
 
 ## Selected Publications
 
