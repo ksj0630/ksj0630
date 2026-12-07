@@ -173,6 +173,11 @@ For the complete publication list, please visit my [Google Scholar](https://scho
 - **B.S. in Geology**  
   Kyungpook National University, 2021
 
+## Research Projects
+
+- **Development of Physics-guided Hybrid Machine Learning Technology for Subsurface Seismic Velocity Estimation**  
+  National Research Foundation of Korea (NRF), 2022–2026
+
 ## Scholarships and Awards
 
 - **2026–2027** | Recipient, SEG/WesternGeco/Carl Savit Memorial Scholarship  
